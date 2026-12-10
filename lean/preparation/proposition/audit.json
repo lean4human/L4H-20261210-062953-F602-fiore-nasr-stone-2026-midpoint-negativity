@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The displayed restriction applies to p. The other two prime slots may contain 2 when the three entries remain distinct, and there is no ordering premise.",
+      "clause": "prime-domain",
+      "conclusion": "A triple satisfying these hypotheses must meet the final disjunction of strict coefficient negativity of the two fixed polynomials.",
+      "definitions": "Nat.Prime is applied separately to p, q and r. The target uses natural primes as in the paper and in the frozen manuscript.",
+      "dependencies": "The arithmetic domain relies on Mathlib natural numbers, Nat.Prime and ordinary equality. No cyclotomic identity is needed to express these premises.",
+      "hypotheses": "The three Nat.Prime implications, the three pairwise inequalities and the last implication p ≠ 2 are the complete prime-domain hypotheses.",
+      "nonvacuity": "The natural triple (3,5,11) meets all three primality hypotheses, all three distinctness hypotheses and p ≠ 2.",
+      "quantifiers": "The outer Lean binder universally quantifies the ordered slots p, q and r over natural numbers before all seven hypotheses.",
+      "scope_and_credit": "The prime context is stated in §6 and Conjecture 6.8 of Fiore, Nasr and Stone. The p ≠ 2 condition comes from the parenthetical midpoint clause.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The factor X forces a.coeff 0 = 0. Coefficients beyond the degree are zero, and the Lean quantifier may range over those indices.",
+      "clause": "midpoint-a",
+      "conclusion": "The left branch tests a.coeff n < 0 for a natural n. The factor X remains part of the tested polynomial and shifts the indices by one.",
+      "definitions": "Definition 6.1 specializes A to X times the squares of Φ_p and Φ_q and the single factors Φ_pq, Φ_pr, Φ_qr and Φ_pqr. Every factor occurs in the binding.",
+      "dependencies": "Polynomial.X, Polynomial.cyclotomic, multiplication and powers in Mathlib express the full integer polynomial directly.",
+      "hypotheses": "The integers p, q and r used as indices are the natural primes in the common domain. Defining A imposes no further condition on their order or size.",
+      "nonvacuity": "All four mixed factors are defined at (3,5,11), where the prime hypotheses hold and their indices are 15, 33, 55 and 165.",
+      "quantifiers": "For each admissible triple the let binding defines one A in Polynomial ℤ. The midpoint fixes all four exponents to 1 before the coefficient test.",
+      "scope_and_credit": "The formula is the midpoint specialization of A in Definition 6.1 by Fiore, Nasr and Stone. The frozen target covers that one exponent tuple.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The factor X forces b.coeff 0 = 0 and the coefficients beyond its degree are zero. A possible occurrence of 2 in q or r does not change the definition.",
+      "clause": "midpoint-b",
+      "conclusion": "The right branch tests b.coeff n < 0 for a natural n. The coefficient comes from the complete B polynomial, including the initial X factor.",
+      "definitions": "Definition 6.1 specializes B to X times the square of Φ_r and the single factors Φ_pq, Φ_pr, Φ_qr and Φ_pqr. Every factor occurs in the binding.",
+      "dependencies": "Mathlib supplies integer polynomials, the cyclotomic polynomials at the four natural product indices and the usual coefficient function.",
+      "hypotheses": "The complementary exponents are fixed by the midpoint. The construction uses the same primality, distinctness and p ≠ 2 premises as A.",
+      "nonvacuity": "At the admissible triple (3,5,11) the squared pure factor is Φ_11 and the mixed factors are those at indices 15, 33, 55 and 165.",
+      "quantifiers": "For each admissible triple the let binding defines one B in Polynomial ℤ. The complementary tuple (2−a,2−b,2−c,2−d) is also (1,1,1,1).",
+      "scope_and_credit": "The formula comes from Definition 6.1 by Fiore, Nasr and Stone and its complementary exponent convention. The manuscript uses the formula as defined there.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The degree-zero coefficients and coefficients past the respective degrees are zero. Strict inequality excludes them without adding a degree restriction.",
+      "clause": "negative-coefficient",
+      "conclusion": "Both branches compare strictly with zero. Inclusive disjunction permits a negative coefficient in either polynomial and also permits one in each.",
+      "definitions": "The notation [X^n] for each complete polynomial is represented by Polynomial.coeff at n. Coefficients and the comparison with zero are in ℤ.",
+      "dependencies": "The positive-direction target uses Mathlib integer order and Polynomial.coeff. The independent disproof can import the fixed TrureTuring result separately.",
+      "hypotheses": "The coefficient condition follows the full prime-domain implications and the two midpoint definitions. The index is an arbitrary natural number.",
+      "nonvacuity": "The prime domain admits (3,5,11). At that triple the fixed upstream result supplies nonnegativity for both polynomials at all natural indices.",
+      "quantifiers": "For every admissible prime triple, Lean asks for a natural index in at least one disjunct. An existential index over a disjunction is equivalent to this form.",
+      "scope_and_credit": "Fiore, Nasr and Stone pose the negativity assertion in Conjecture 6.8. The cited fixed TrureTuring declaration refutes the midpoint assertion.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "fabac63bd6ea2b0645a44b1796af06d10f291096c23cdaa686fdaff77e2fa1d7",
+  "repository": "lean4human/L4H-20261210-062953-F602-fiore-nasr-stone-2026-midpoint-negativity",
+  "reviewer_operation": "site-review-DHy7BG2mGiLOi9eawW9u_ImS9vY2ohA6Zb5myc7wGQ8",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The four clauses cover the complete frozen midpoint assertion. The prime-domain excerpt covers the universal domain, the two displayed product rows give all factors of the paired polynomials, and the final question fixes the natural-degree strict negativity disjunction. Definition 6.1 and the explicit parenthesis of Conjecture 6.8 in arXiv:2606.20311v1 support the scope. The p ≠ 2 restriction is attached to p exactly as printed.",
+  "source_digest": "638ecd47c35ae20f07bfd7416d9d94e7a88d9dcd82e63a932a840af4e17c26f1",
+  "target_id": "proposition"
+}

@@ -24,6 +24,30 @@
           "value": "在中点处，下标为不同素数乘积的因子在两个多项式之间平均分配。如果任一多项式有负系数，这一对生成函数就无法表示面数分别为 $(pq)^2$ 和 $r^2$、点数和频数与两枚标准 $pqr$ 面骰子相同的骰子。"
         }
       },
+      "review": {
+        "boundary_cases": "The hypothesis p ≠ 2 leaves q or r eligible to be 2. There is no order assumption. Degree zero and degrees beyond the polynomial degree have coefficient zero.",
+        "correspondence": {
+          "conclusion": "The polynomial coefficient test is the disjunction of an integer coefficient strictly below zero in A or B, at a natural degree.",
+          "correspondence": "The two let bindings match every factor of the frozen display in Polynomial ℤ, and the outer universal binders and inner existential tests preserve the statement.",
+          "definitions": "Definition 6.1 on p. 18 specifies the factors and pairs A at (a,b,c,d) with B at the complementary tuple. Both tuples at the midpoint are (1,1,1,1).",
+          "hypotheses": "The frozen source takes p, q and r to be pairwise distinct natural primes and imposes p ≠ 2. Lean has one implication for each assumption.",
+          "reviewer": "site-review-DHy7BG2mGiLOi9eawW9u_ImS9vY2ohA6Zb5myc7wGQ8",
+          "scope": "This target formalizes the expressly included midpoint assertion of Conjecture 6.8. Other exponent tuples in the paper are outside its quantified domain.",
+          "source_statement": "Conjecture 6.8 on p. 21 expressly includes the case a=b=c=d=1 with p ≠ 2 and predicts a negative coefficient in at least one of the paired polynomials."
+        },
+        "dependencies": "Target.lean imports Mathlib for the natural prime predicate, integer cyclotomic polynomials and their coefficients. The upstream result is imported by the candidate disproof.",
+        "domains": "Primes and coefficient degrees are natural numbers. The polynomials and their coefficients are over the integers.",
+        "evidence": {
+          "audit_sha256": "ce386c5f06fdf51d2a0613303dd39da7511f6b0e36e182b9321d08dd660e6a0d",
+          "owner_pull_request": 1,
+          "proposal_sha256": "fabac63bd6ea2b0645a44b1796af06d10f291096c23cdaa686fdaff77e2fa1d7"
+        },
+        "nonvacuity": "The triple (3,5,11) satisfies the entire domain, and the selected upstream declaration uses it as a counterexample.",
+        "preparer": "site-publication-3a67be7be7770e7e6f66aaf650d802499ab8b612",
+        "reviewer": "site-review-DHy7BG2mGiLOi9eawW9u_ImS9vY2ohA6Zb5myc7wGQ8",
+        "source_sha256": "638ecd47c35ae20f07bfd7416d9d94e7a88d9dcd82e63a932a840af4e17c26f1",
+        "target_digest": "b8aa5d550ecbfb638a2406e9a68cd95f3dec8851200f73598347e434477efec2"
+      },
       "source": {
         "authors": [
           "Evelyn Fiore",
@@ -36,7 +60,7 @@
         "revision": "3a67be7be7770e7e6f66aaf650d802499ab8b612",
         "sha256": "638ecd47c35ae20f07bfd7416d9d94e7a88d9dcd82e63a932a840af4e17c26f1"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "b8aa5d550ecbfb638a2406e9a68cd95f3dec8851200f73598347e434477efec2"
     }
   }

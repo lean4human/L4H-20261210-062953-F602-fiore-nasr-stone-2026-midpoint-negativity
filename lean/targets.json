@@ -9,5 +9,35 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261210-062953-F602-fiore-nasr-stone-2026-midpoint-negativity",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Let $p,q,r$ be pairwise distinct primes with $p\\ne 2$, and let $\\Phi_m(X)$ be the $m$th cyclotomic polynomial in $\\mathbb{Z}[X]$. At the midpoint $a=b=c=d=1$ of the exponent choices in Definition 6.1, the paired polynomials are\n$$\n\\begin{aligned}\nA_{1,1,1,1}(X)&=X\\Phi_p(X)^2\\Phi_q(X)^2\\Phi_{pq}(X)\\Phi_{pr}(X)\\Phi_{qr}(X)\\Phi_{pqr}(X),\\\\\nB_{1,1,1,1}(X)&=X\\Phi_r(X)^2\\Phi_{pq}(X)\\Phi_{pr}(X)\\Phi_{qr}(X)\\Phi_{pqr}(X).\n\\end{aligned}\n$$\n\nMust at least one of these two polynomials have a strictly negative coefficient for every such triple? Equivalently, must there be a degree $n\\in\\mathbb{N}$ with $[X^n]A_{1,1,1,1}(X)<0$ or $[X^n]B_{1,1,1,1}(X)<0$?",
+          "title": "Fiore–Nasr–Stone Conjecture 6.8, midpoint coefficient negativity",
+          "value": "At the midpoint the factors indexed by products of distinct primes split evenly between the two polynomials. A negative coefficient excludes the pair as generating functions for dice with $(pq)^2$ and $r^2$ faces matching the sum frequencies of two standard $pqr$-sided dice."
+        },
+        "zh": {
+          "statement": "设 $p,q,r$ 为两两不同的素数，且 $p\\ne 2$。记 $\\Phi_m(X)$ 为 $\\mathbb{Z}[X]$ 中的第 $m$ 个分圆多项式。在定义 6.1 的指数取值中，取中点 $a=b=c=d=1$，得到配对的多项式\n$$\n\\begin{aligned}\nA_{1,1,1,1}(X)&=X\\Phi_p(X)^2\\Phi_q(X)^2\\Phi_{pq}(X)\\Phi_{pr}(X)\\Phi_{qr}(X)\\Phi_{pqr}(X),\\\\\nB_{1,1,1,1}(X)&=X\\Phi_r(X)^2\\Phi_{pq}(X)\\Phi_{pr}(X)\\Phi_{qr}(X)\\Phi_{pqr}(X).\n\\end{aligned}\n$$\n\n对每组这样的素数，两个多项式中是否至少有一个含有严格为负的系数？等价地，是否存在次数 $n\\in\\mathbb{N}$，使得 $[X^n]A_{1,1,1,1}(X)<0$ 或 $[X^n]B_{1,1,1,1}(X)<0$？",
+          "title": "Fiore–Nasr–Stone 猜想 6.8 的中点情形中负系数的存在性",
+          "value": "在中点处，下标为不同素数乘积的因子在两个多项式之间平均分配。如果任一多项式有负系数，这一对生成函数就无法表示面数分别为 $(pq)^2$ 和 $r^2$、点数和频数与两枚标准 $pqr$ 面骰子相同的骰子。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Evelyn Fiore",
+          "George D. Nasr",
+          "Cooper Stone"
+        ],
+        "locator": "§6, Conjecture 6.8, p. 21, the parenthetical case a = b = c = d = 1 and p ≠ 2. See Definition 6.1, p. 18, for the two polynomials.",
+        "path": "README.md",
+        "prior_credit": "Fiore, Nasr, and Stone explicitly pose the midpoint assertion in Conjecture 6.8. The cited TrureTuring theorem proves its negation with (3,5,11), for which both complete polynomials have nonnegative coefficients in every degree. The same instance also refutes the full conjecture because the authors expressly include the midpoint in its scope.",
+        "revision": "3a67be7be7770e7e6f66aaf650d802499ab8b612",
+        "sha256": "638ecd47c35ae20f07bfd7416d9d94e7a88d9dcd82e63a932a840af4e17c26f1"
+      },
+      "state": "preparing",
+      "target_digest": "b8aa5d550ecbfb638a2406e9a68cd95f3dec8851200f73598347e434477efec2"
+    }
+  }
 }
